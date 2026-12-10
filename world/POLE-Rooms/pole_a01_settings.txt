@@ -1,10 +1,15 @@
 Template: NONE
-DangerType: None
+DangerType: AerieBlizzard
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04999999
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
 Clouds: 0
-Palette: 13
-EffectColorA: 2
-EffectColorB: 5
-Effects: LightRain-0.3043478-20-20, 
-PlacedObjects: CurvedSlope><684.3201><50.33725><26~76^8~33^12~38^7~, 
-AmbientSounds: SPOT><tm_metalgroans.ogg><696.6747><548.4027><0.2065217><1><1560.675><194.4027><-303.3553><0.6446533><0><0.1869567, 
-FadePalette: 30, 0.5869565, 0.5869565
+Palette: 145
+EffectColorA: 6
+EffectColorB: 21
+Effects: LightRain-0-20-20, Suffocation-0-30-30, Fog-1-26-88, 
+PlacedObjects: CurvedSlope><684.3201><50.33725><26~76^8~33^12~38^7~, SnowSource><182.4443><431.7975><Radial~-68~249~50~86.60254~1~1, SnowSource><542><415><None~-24~152~50~86.60254~0.6195652~1, SnowSource><784><83><Radial~-24~152~50~86.60254~0.7608696~1, SnowSource><864><515><Radial~-24~152~50~86.60254~1~1, SnowSource><1682><647><Radial~-24~152~50~86.60254~1~1, SnowSource><1326><575><Radial~-24~152~50~86.60254~0.6956522~1, SnowSource><1091><527><Radial~-24~152~50~86.60254~0.6956522~1, SnowSource><1933><590><Radial~-26~172~50~86.60254~0.8260869~1, SnowSource><2111><613><Radial~-26~172~50~86.60254~0.8260869~1, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><720.6479><565.1346><0.6739131><1, OMNI><AM_SUB-BlankState.ogg><754.0942><262.1254><0.326087><1, 
+FadePalette: 30, 0, 0

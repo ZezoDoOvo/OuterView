@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: AerieBlizzard
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04999999
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 69
+Effects: SilenceWater-0.3586957-20-20, WaterDepth-0.06521739-18-43, 
+PlacedObjects: AirPocket><68.80017><925.992><76~256~30~30~Y~258, AirPocket><-218.0799><1077.567><785~152~30~30~Y~126, Mushroom><232.9399><782.5627><0~0~2~3, Mushroom><214.9111><759.0708><0~0~2~3, BubbleGrass><291.0804><791.6439><0~0~4~9, CurvedSlope><66.60757><766.6686><19~63^-6~37^-7~55^-4~, 
+FadePalette: 35, 0.3695652, 0.3695652

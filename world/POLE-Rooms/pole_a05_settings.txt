@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: AerieBlizzard
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04999999
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 146
+FadePalette: 147, 0.2608243
+MorePalette0: 35, 0.3369565
+MorePalette1: 69, 0.4565217

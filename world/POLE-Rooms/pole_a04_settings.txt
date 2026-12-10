@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: AerieBlizzard
+CeilingDrips: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04999999
+SecondWaveLength: 0
+SecondWaveAmplitude: 0
+Clouds: 0
+Grime: 0.2391304
+RandomItemDensity: 0.9565217
+RandomItemSpearChance: 0.8630434
+WaterReflectionAlpha: 0
+Palette: 146
+Effects: Desaturation-0.4891304-20-20, SilenceWater-0.3478261-30-30, DirtyWater-0-40-40, 
+PlacedObjects: AirPocket><219.5642><-25.17593><589~187~30~30~Y~-3, ExitSymbolHidden><362.1509><136.3688><, BubbleGrass><150.119><281.6512><0~0~4~9, 
+AmbientSounds: OMNI><AM_WIN-StrongWnd2.ogg><760.9273><502.5637><0.4456522><1, OMNI><AM_WIN-HowlingWnd.ogg><748.3271><546.4345><0.1956522><1, OMNI><AM_ENV-WallHum.ogg><758.8441><434.3235><0.173913><1, 
+FadePalette: 35, 0.4130435

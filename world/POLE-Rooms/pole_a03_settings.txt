@@ -1,3 +1,5 @@
 Template: NONE
-Palette: 13
+Clouds: 0
+Palette: 145
+Effects: SilenceWater-0.7826087-20-20, Darkness-0.4891304-40-40, Desaturation-0.5869565-30-30, 
 FadePalette: 30, 0.3369565

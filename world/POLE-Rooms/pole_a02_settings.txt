@@ -1,0 +1,10 @@
+Template: NONE
+WaveSpeed: 0.4955489
+WaveLength: 0.9977744
+WaveAmplitude: 2.864203E-09
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 145
+EffectColorA: 2
+EffectColorB: 5
+FadePalette: 30, 0

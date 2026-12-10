@@ -1,0 +1,10 @@
+Template: NONE
+WaveSpeed: 0.5105324
+WaveLength: 0.9947338
+WaveAmplitude: 4.095289E-05
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0
+Palette: 69
+Effects: VoidMelt-0-20-20, 
+FadePalette: 22, 0.5, 0.4782609
